@@ -26,11 +26,17 @@ git clone git@github.com:azerothcore/mod-pvp-titles.git modules/mod-pvp-titles
 rm -rf modules/mod-pvp-titles/.git
 git add -f modules/mod-pvp-titles
 
+# mod-reagent-bank-account
+rm -rf modules/mod-reagent-bank-account
+git clone git@github.com:SoulSeekkor/mod-reagent-bank-account.git modules/mod-reagent-bank-account
+rm -rf modules/mod-reagent-bank-account/.git
+git add -f modules/mod-reagent-bank-account
+
 # mod-reagent-bank
-rm -rf modules/mod-reagent-bank
-git clone git@github.com:ZhengPeiRu21/mod-reagent-bank.git modules/mod-reagent-bank
-rm -rf modules/mod-reagent-bank/.git
-git add -f modules/mod-reagent-bank
+# rm -rf modules/mod-reagent-bank
+# git clone git@github.com:ZhengPeiRu21/mod-reagent-bank.git modules/mod-reagent-bank
+# rm -rf modules/mod-reagent-bank/.git
+# git add -f modules/mod-reagent-bank
 
 # mod-transmog
 rm -rf modules/mod-transmog
